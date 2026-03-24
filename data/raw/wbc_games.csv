@@ -1,0 +1,7 @@
+game,round,opponent,flag,R_ITA,R_OPP,result,venue,run_diff,run_diff_cumsum
+1,Pool B,Brasil,BRA,8,0,W,Taichung,8,8
+2,Pool B,Gran Bretana,GBR,7,4,W,Taichung,3,11
+3,Pool B,Estados Unidos,USA,8,6,W,Taichung,2,13
+4,Pool B,Mexico,MEX,9,1,W,Tokyo,8,21
+5,Cuartos,Puerto Rico,PUR,8,6,W,Tokyo,2,23
+6,Semifinal,Venezuela,VEN,2,4,L,Tokyo,-2,21
