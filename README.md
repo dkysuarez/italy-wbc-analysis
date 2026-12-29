@@ -110,4 +110,3 @@ The app is built with **Streamlit** and **Plotly**. It includes:
 ## License
 
 MIT – free to use and adapt with attribution.
-onsistente. Puedes proceder con la publicación. ¿Quieres que revise o ajuste algo más?
